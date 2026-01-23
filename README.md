@@ -15,11 +15,6 @@ This repository contains code for feature-based prediction of single-trial TMS-e
 ##### ├── 📄 README.md # This file
 
 ## Citation
-@article{ahola2025predictive,
-  title={Predictive modeling of TMS-evoked responses: Unraveling instantaneous excitability states},
-  author={Ahola, Oskari and Haxel, Lisa and Ermolova, Maria and Humaidan, Dania and Mutanen, Tuomas P and Laine, Mikael and Makkonen, Matilda and Ukharova, Elena and Roine, Timo and Lioumis, Pantelis and others},
-  journal={NeuroImage},
-  pages={121553},
-  year={2025},
-  publisher={Elsevier}
-}
+### If you find this repository useful, please cite
+
+Ahola, O., Haxel, L., Ermolova, M., Humaidan, D., Mutanen, T. P., Laine, M., ... & Ziemann, U. (2025). Predictive modeling of TMS-evoked responses: Unraveling instantaneous excitability states. NeuroImage, 121553.
