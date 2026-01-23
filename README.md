@@ -1,4 +1,4 @@
-# Predictive modeling of TMS-evoked responses: unraveling instantaneous excitability states
+# Predictive modeling of TMS-evoked responses: Unraveling instantaneous excitability states
 
 ![Project Logo](project_logo_teps.png)
 
