@@ -13,3 +13,13 @@ This repository contains code for feature-based prediction of single-trial TMS-e
 ##### ├── 🧊 Source_modeling/ # Scripts for single-trial dipole extraction and distributed source modeling
 ##### ├── 🧠 TMS_EEG_preprocessing/ # Scripts for preprocessing TMS–EEG/EMG data
 ##### ├── 📄 README.md # This file
+
+## Citation
+@article{ahola2025predictive,
+  title={Predictive modeling of TMS-evoked responses: Unraveling instantaneous excitability states},
+  author={Ahola, Oskari and Haxel, Lisa and Ermolova, Maria and Humaidan, Dania and Mutanen, Tuomas P and Laine, Mikael and Makkonen, Matilda and Ukharova, Elena and Roine, Timo and Lioumis, Pantelis and others},
+  journal={NeuroImage},
+  pages={121553},
+  year={2025},
+  publisher={Elsevier}
+}
